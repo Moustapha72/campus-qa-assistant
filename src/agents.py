@@ -113,8 +113,9 @@ class RetrievalAgent(BaseAgent):
                     "message": retrieval_res["error"]
                 }
                 
+            retrieval_status = retrieval_res.get("status", "success")
             return {
-                "status": "success",
+                "status": retrieval_status,
                 "agent": self.name,
                 "documents": retrieval_res["documents_found"],
                 "source": retrieval_res["source"]
@@ -138,7 +139,7 @@ class ResponseAgent(BaseAgent):
             role="Formulates accurate student answers and evaluates the need for Human-in-the-Loop validation."
         )
 
-    def run(self, question: str, intent: str, documents: List[Dict[str, Any]]) -> Dict[str, Any]:
+    def run(self, question: str, intent: str, documents: List[Dict[str, Any]], status: str = "success") -> Dict[str, Any]:
         """
         Synthesizes a response using the retrieved documents.
         
@@ -146,12 +147,13 @@ class ResponseAgent(BaseAgent):
             question (str): Student's question.
             intent (str): Predicted intent class.
             documents (list): List of retrieved and ranked document dictionaries.
+            status (str): Retrieval execution status.
         Returns:
             dict: Structured status dictionary containing the draft answer and HITL flag.
         """
         try:
             # Format answer and check safety keywords using the generator tool
-            generation = answer_generator_tool(question, intent, documents)
+            generation = answer_generator_tool(question, intent, documents, status)
             
             return {
                 "status": "success",

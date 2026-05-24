@@ -45,7 +45,7 @@
     "id": "prof_davis",
     "intent": "professor",
     "title": "Professor Sarah Davis Contact Info",
-    "content": "Professor Sarah Davis teaches Database Systems and Big Data. Her email is sarah.davis@uir.ac.ma. Her office is in Block C, Room 305. Office hours are Mondays and Wednesdays from 10:00 AM to 12:00 PM.",
+    "content": "Professor Sarah Davis teaches Database Systems and Big Data. Her email is sarah.davis@uir.ac.ma. His office is in Block C, Room 305. Office hours are Mondays and Wednesdays from 10:00 AM to 12:00 PM.",
     "source": "campus_knowledge_base"
   },
   {
@@ -214,6 +214,230 @@
     "intent": "course",
     "title": "Deep Learning Course Details",
     "content": "Course Code: CS-405. Credits: 4. Description: Covers deep neural networks, convolutional neural networks, recurrent networks, and transformers. Prerequisites: Machine Learning (CS-401), Linear Algebra (MATH-201), and Introduction to Python programming (CS-102).",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "exam_absence_policy",
+    "intent": "exam",
+    "title": "Exam Absence and Medical Excuse Policy",
+    "content": "Students who miss an exam due to illness or emergency must submit a formal medical certificate or proof of emergency to the Student Affairs Administration within 48 hours. Unexcused absences will result in a grade of zero (0) for that specific exam.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "exam_reschedule_procedure",
+    "intent": "exam",
+    "title": "Procedure for Rescheduling Midterm or Final Exams",
+    "content": "To request rescheduling of an exam, students must complete the 'Exam Reschedule Request Form' on the student portal, attach approved supporting documentation (e.g. validated medical certificate), and obtain written approval from both the course professor and the department coordinator before the make-up exam date.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "exam_grade_appeal",
+    "intent": "exam",
+    "title": "Official Grade Appeal and Review Procedure",
+    "content": "If a student believes there was an error in their exam grading, they must submit a formal Grade Appeal Form to the department coordinator within 7 calendar days of the grade publication. A committee will review the exam booklet, and the decision will be final.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "prof_advisor_jackson",
+    "intent": "professor",
+    "title": "Dr. Robert Jackson Senior Academic Advisor",
+    "content": "Dr. Robert Jackson is the senior academic advisor for undergraduate engineering and computer science students. Email: robert.jackson@uir.ac.ma. Office: Block B, Room 302. Office hours for academic advising: Tuesdays and Fridays from 10:00 AM to 12:00 PM.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "prof_advisor_adams",
+    "intent": "professor",
+    "title": "Professor Helen Adams Academic Advising Coordinator",
+    "content": "Professor Helen Adams coordinates the student advising program and helps with study plan validations. Email: helen.adams@uir.ac.ma. Office: Block A, Room 215. Office hours: Wednesdays and Thursdays from 3:00 PM to 5:00 PM.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "reg_problem_escalation",
+    "intent": "registration",
+    "title": "Escalation Policy for Registration Conflicts and Problems",
+    "content": "In case of severe registration errors, system crashes, or schedule conflicts, students should contact the Registrar Helpdesk via portal ticket. If unresolved within 24 hours, escalate by emailing the Registrar Director at registrar.director@uir.ac.ma with your student ID and ticket number.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "course_add_drop_policy",
+    "intent": "course",
+    "title": "Add Drop Course Guidelines and Regulations",
+    "content": "The official add/drop period runs during the first two weeks of each semester. Students can modify their schedule without academic or financial penalty. Drops requested after week 2 but before week 10 will result in a 'W' (Withdrawal) grade on the transcript.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "reg_prereq_waiver",
+    "intent": "registration",
+    "title": "Course Prerequisite Waiver Procedure",
+    "content": "To register for a course without meeting its strict prerequisites, a student must submit the 'Prerequisite Waiver Request Form' signed by the course instructor proving prior equivalent knowledge. The form must then be approved by the Department Head and sent to the Registrar.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "gen_book_borrowing",
+    "intent": "general",
+    "title": "Library Book Borrowing Policies and Limits",
+    "content": "Undergraduate students can borrow up to 5 books for a maximum duration of 14 days. Postgraduate students can borrow up to 10 books for 30 days. Renewals can be done online through the library portal twice, provided no other student has reserved the book. Late returns incur a fine of 5 DH per day.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "gen_wifi_support",
+    "intent": "general",
+    "title": "Campus Wi-Fi Technical Support and Troubleshooting",
+    "content": "If you experience connection problems with 'UIR-Secure' Wi-Fi, ensure your operating system is updated and that you enter your username without '@student.uir.ac.ma'. If problems persist, visit the IT Support Helpdesk in Block C, Ground Floor, or submit a support ticket at itsupport@uir.ac.ma.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "gen_it_support",
+    "intent": "general",
+    "title": "IT Support Helpdesk Contact Information",
+    "content": "The central IT Support Desk handles email access, portal password resets, software licenses, and hardware issues. Location: Block C, Ground Floor (next to Lab 101). Operating Hours: Monday to Friday, 8:30 AM to 5:30 PM. Support Hotline: +212 530 000 115. Email: itsupport@uir.ac.ma.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "gen_student_card",
+    "intent": "general",
+    "title": "Student ID Card Issuance and Security Procedure",
+    "content": "All students must carry their physical student ID card at all times for security access, library borrowing, and exam entry. First-time card collection is at Student Affairs, Block A, Room 102 during orientation week. For lost cards, pay 50 DH fee at Finance and bring receipt to Student Affairs for a replacement.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "gen_scholarship_certificate",
+    "intent": "general",
+    "title": "Requesting Official Scholarship Certificates",
+    "content": "To obtain an official certificate proving your scholarship status (for external administrative or visa purposes), submit a request under 'Certificates' in the student portal. Certificates are prepared by the Scholarship Office within 3 working days and can be collected in Block A, Room 105.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "loc_cafeteria_main",
+    "intent": "location",
+    "title": "Main Cafeteria Location and Dining Hours",
+    "content": "The Main University Cafeteria is located on the ground floor of Block D (Student Union building). Dining hours: Breakfast from 7:30 AM to 9:30 AM, Lunch from 12:00 PM to 2:30 PM, and Dinner from 7:00 PM to 9:30 PM. Sandwiches and quick snacks are available all day.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "gen_student_clubs",
+    "intent": "general",
+    "title": "Student Clubs and Extra-Curricular Activities",
+    "content": "UIR hosts over 20 student-run clubs, including the Robotics Club, Debate Society, Theater Club, and Sports Association. Students can sign up during 'Clubs Day' in October, or contact the Student Affairs Student Life division in Block D, Room 202 to register or propose a new club.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "gen_shuttle_bus",
+    "intent": "general",
+    "title": "Campus Shuttle Bus Schedule and Transport Information",
+    "content": "Free university shuttle buses run daily between the campus and main city transit hubs (Rabat Agdal, Salé Tabriquet, and Temara). The morning shuttles run every 30 minutes from 7:00 AM to 9:00 AM, and afternoon return shuttles run hourly from 4:30 PM to 7:30 PM. The shuttle station is situated next to the campus East Entrance.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "loc_health_center_main",
+    "intent": "location",
+    "title": "Student Health Center Location and Clinic Hours",
+    "content": "The Student Health Center is located on the ground floor of Block E (Residential Villa area). The medical clinic provides first aid, general practitioner consultations, and psychological counseling. Hours: Monday to Friday from 8:30 AM to 6:00 PM. Emergency line: +212 530 000 118.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "gen_lost_found",
+    "intent": "general",
+    "title": "Campus Security Lost and Found Office",
+    "content": "Lost personal items should be reported to or claimed at the Lost and Found desk located at the Block A Campus Security entrance. Items found across campus are held for a maximum of 30 days before being donated or discarded. To claim an item, you must present your student ID.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "gen_internship_office",
+    "intent": "general",
+    "title": "Career and Internship Office Contact",
+    "content": "The Career Services and Internship Office assists students with internship placement, resume review, and interview prep. Location: Block C, Room 208. Open Monday to Friday, 9:00 AM to 5:00 PM. Email: career.center@uir.ac.ma. Annual internship agreements must be submitted here for validation before starting work.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "loc_student_affairs",
+    "intent": "location",
+    "title": "Student Affairs Office Location",
+    "content": "The Student Affairs Office is located in Block A, Ground Floor, Rooms 101 to 105. This central administration handles registrations, student card issues, official transcripts, and general academic procedures.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "course_big_data_details",
+    "intent": "course",
+    "title": "Big Data Systems Course Description",
+    "content": "Course Code: CS-408. Credits: 4. Description: Focuses on distributed computing paradigms, Hadoop, Spark, NoSQL databases, and large-scale data processing pipeline design. Prerequisites: Database Management Systems (CS-305).",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "course_ai_details",
+    "intent": "course",
+    "title": "Artificial Intelligence Course Description",
+    "content": "Course Code: CS-309. Credits: 4. Description: Covers heuristic search, knowledge representation, logic, probabilistic reasoning, and introduction to learning models. Prerequisites: Python Programming (CS-102) and Advanced Algorithms (CS-301).",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "prof_davis_details",
+    "intent": "professor",
+    "title": "Professor Sarah Davis Academic Profile",
+    "content": "Dr. Sarah Davis is a leading researcher in Big Data and Database management. She leads the Data Engineering lab. Contact: sarah.davis@uir.ac.ma. Office hours: Mondays/Wednesdays 10:00 AM - 12:00 PM in Block C, Room 305.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "loc_block_b_labs",
+    "intent": "location",
+    "title": "Block B Computer Labs Locations",
+    "content": "Block B houses 4 computer laboratories located on the 2nd floor (Rooms B201 to B204). These labs are equipped with high-performance workstations and are open for independent student practice daily from 6:00 PM to 10:00 PM.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "loc_block_c_labs",
+    "intent": "location",
+    "title": "Block C Engineering Labs Locations",
+    "content": "Block C houses the advanced networking and database engineering labs on the 1st floor (Rooms C101 and C102). Security badge access is required, which can be activated by request at the IT Support Helpdesk.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "reg_tuition_fees",
+    "intent": "registration",
+    "title": "Tuition Payment Plans and Methods",
+    "content": "Tuition payments can be made in full at the beginning of each academic year or split into three term payments. Payment methods include bank transfer, certified check, or online credit card payment through the student portal.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "reg_late_registration",
+    "intent": "registration",
+    "title": "Late Registration Penalties and Rules",
+    "content": "Students registering after the official deadlines (September 15th for Fall, January 25th for Spring) will be subject to a late enrollment fee of 500 DH. No registrations are accepted after the third week of classes.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "gen_sports_facilities",
+    "intent": "general",
+    "title": "Campus Sports Complex Facilities and Booking",
+    "content": "The University Sports Complex includes an indoor gymnasium, outdoor football pitches, tennis courts, and a fitness center. Open daily from 7:00 AM to 10:00 PM. Facilities must be booked 24 hours in advance via the student portal.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "gen_housing_services",
+    "intent": "general",
+    "title": "On Campus Student Housing and Residence Policy",
+    "content": "On-campus housing is managed by the Residence Office in Block E. Accommodation is offered in shared or single rooms, including high-speed internet, heating, and weekly cleaning. Rent is payable semi-annually.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "gen_parking_permit",
+    "intent": "general",
+    "title": "Student Parking Permits and Rules",
+    "content": "Students wishing to park personal vehicles on campus must obtain an annual Parking Permit sticker from Student Affairs in Block A. Vehicles must be parked in the designated student green zone. Unauthorized parking will lead to vehicle towing.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "grade_appeal_procedure",
+    "intent": "general",
+    "title": "Grade Appeal Procedure",
+    "content": "Students who believe a grade is incorrect may submit a grade appeal request to Academic Affairs within the official deadline. The request must include the course name, instructor name, grade received, and justification. Academic Affairs reviews the case with the department coordinator.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "professor_deep_learning",
+    "intent": "professor",
+    "title": "Deep Learning Professor Contact Info",
+    "content": "Dr. Emily Carter teaches Deep Learning. Her email is emily.carter@uir.ac.ma. Her office is in Block C, Room 410. Office hours are Tuesdays from 10:00 AM to 12:00 PM.",
     "source": "campus_knowledge_base"
   }
 ]

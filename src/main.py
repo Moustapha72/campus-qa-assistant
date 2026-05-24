@@ -33,7 +33,7 @@ def main() -> None:
     c_reset = "\033[0m"
 
     print(f"{c_bold}{c_blue}" + "=" * 60)
-    print("🎓       WELCOME TO THE CAMPUS Q&A ASSISTANT (UIR)       🎓")
+    print("***       WELCOME TO THE CAMPUS Q&A ASSISTANT (UIR)       ***")
     print("=" * 60 + f"{c_reset}")
     print(f"Multi-Agent System powered by a PyTorch Neural Intent Classifier.")
     print(f"Type '{c_bold}exit{c_reset}' to shut down the interface.\n")
@@ -43,7 +43,7 @@ def main() -> None:
         orchestrator = CampusQAOrchestrator()
         log_event("MainCLI", "system_startup", "success", {})
     except Exception as e:
-        print(f"{c_red}{c_bold}❌ System Initialization Error:{c_reset} {e}")
+        print(f"{c_red}{c_bold}[ERROR] System Initialization Error:{c_reset} {e}")
         log_event("MainCLI", "system_startup", "failed", {"error": str(e)})
         return
 
@@ -55,7 +55,7 @@ def main() -> None:
 
             # 1. Error Handling: Empty questions
             if not question:
-                print(f"{c_yellow}⚠️ Input warning: Please enter a non-empty question.{c_reset}")
+                print(f"{c_yellow}[WARNING] Input warning: Please enter a non-empty question.{c_reset}")
                 continue
 
             # Check termination command
@@ -69,9 +69,15 @@ def main() -> None:
             # Run the multi-agent pipeline
             result = orchestrator.process_query(question)
 
+            # Check if query is out of scope or personal data request (Query Router clean display)
+            if result.get("status") in ["out_of_scope", "personal_data_request"]:
+                print(f"\n{c_bold}Final Generated Response:{c_reset}")
+                print(result.get("answer"))
+                continue
+
             # 2. Error Handling: Pipeline failure propagation
             if result.get("status") == "error":
-                print(f"{c_red}{c_bold}❌ Pipeline Execution Failed:{c_reset} {result.get('message')}")
+                print(f"{c_red}{c_bold}[ERROR] Pipeline Execution Failed:{c_reset} {result.get('message')}")
                 continue
 
             # Render Pipeline Results
@@ -79,29 +85,29 @@ def main() -> None:
             print(f"{c_bold}{c_cyan}                    PIPELINE RESULTS                    {c_reset}")
             print("=" * 55)
             
-            print(f"{c_bold}🎯 Classified Intent:{c_reset} {c_green}{result.get('intent').upper()}{c_reset}")
-            print(f"{c_bold}📈 Neural Confidence:{c_reset} {c_green}{result.get('confidence') * 100:.2f}%{c_reset}")
+            print(f"{c_bold}Classified Intent:{c_reset} {c_green}{result.get('intent').upper()}{c_reset}")
+            print(f"{c_bold}Neural Confidence:{c_reset} {c_green}{result.get('confidence') * 100:.2f}%{c_reset}")
             
             docs = result.get("documents", [])
-            print(f"{c_bold}📂 Knowledge Retrieval:{c_reset} {len(docs)} documents matched")
+            print(f"{c_bold}Knowledge Retrieval:{c_reset} {len(docs)} documents matched")
             if docs:
                 for idx, doc in enumerate(docs[:2], 1):  # display top 2 records
                     print(f"   [{idx}] Source title: '{doc.get('title')}'")
             
-            print(f"\n{c_bold}💬 Final Generated Response:{c_reset}")
+            print(f"\n{c_bold}Final Generated Response:{c_reset}")
             # If HITL was triggered, validation notification is already printed inside the orchestrator
             print(result.get("answer"))
             print("=" * 55)
 
         # 3. Error Handling: Keyboard Interrupt (Ctrl+C)
         except KeyboardInterrupt:
-            print(f"\n\n{c_yellow}⚠️ Operation interrupted by supervisor. Shutting down. Goodbye!{c_reset}")
+            print(f"\n\n{c_yellow}[WARNING] Operation interrupted by supervisor. Shutting down. Goodbye!{c_reset}")
             log_event("MainCLI", "keyboard_interrupt", "success", {})
             break
 
         # 4. Error Handling: General safety fallback to prevent application crashes
         except Exception as e:
-            print(f"\n{c_red}❌ An unexpected application error occurred: {e}{c_reset}")
+            print(f"\n{c_red}[ERROR] An unexpected application error occurred: {e}{c_reset}")
             log_event("MainCLI", "unexpected_exception", "error", {"error": str(e)})
 
 
