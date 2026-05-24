@@ -1,0 +1,901 @@
+{
+  "metrics": {
+    "total_tests": 36,
+    "passed_tests": 36,
+    "failed_tests": 0,
+    "success_rate_percent": 100.0,
+    "hitl_accuracy_percent": 100.0,
+    "fallback_accuracy_percent": 100.0,
+    "out_of_scope_blocking_accuracy_percent": 100.0,
+    "personal_data_blocking_accuracy_percent": 100.0,
+    "retrieval_relevance_accuracy_percent": 100.0
+  },
+  "failed_cases": [],
+  "logs": [
+    {
+      "question": "Who is Professor John Smith?",
+      "category": "Normal answerable",
+      "expected": {
+        "question": "Who is Professor John Smith?",
+        "category": "Normal answerable",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "john.smith@uir.ac.ma",
+          "Block B"
+        ],
+        "expected_hitl": false,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "According to campus records for 'Professor John Smith Contact Info':\nProfessor John Smith teaches Artificial Intelligence and Machine Learning. His email is john.smith@uir.ac.ma. His office is located in Block B, Room 204. Office hours are Tuesdays and Thursdays from 2:00 PM to 4:00 PM.",
+        "hitl_triggered": false,
+        "documents_count": 1
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "What are the hours of the library?",
+      "category": "Normal answerable",
+      "expected": {
+        "question": "What are the hours of the library?",
+        "category": "Normal answerable",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "8:00 AM",
+          "10:00 PM"
+        ],
+        "expected_hitl": false,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "According to campus records for 'Campus Library Operating Hours':\nThe campus library is open Monday through Friday from 8:00 AM to 10:00 PM, and Saturdays from 9:00 AM to 5:00 PM. During exam weeks, library hours are extended until midnight.",
+        "hitl_triggered": false,
+        "documents_count": 2
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "Where is the Student Health Center located?",
+      "category": "Normal answerable",
+      "expected": {
+        "question": "Where is the Student Health Center located?",
+        "category": "Normal answerable",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "Block E",
+          "ground floor"
+        ],
+        "expected_hitl": false,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "According to campus records for 'Student Health Center Location':\nThe Student Health Center is located on the ground floor of Block E (Residential Area). It is open Monday to Friday from 8:30 AM to 6:00 PM for medical consultations and emergency assistance.",
+        "hitl_triggered": false,
+        "documents_count": 2
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "Where Dr Martinez office located?",
+      "category": "Normal answerable",
+      "expected": {
+        "question": "Where Dr Martinez office located?",
+        "category": "Normal answerable",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "Block A",
+          "Room 412"
+        ],
+        "expected_hitl": true,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "According to campus records for 'Dr. Martinez Mathematics Coordinator Info':\nDr. Martinez is the Mathematics department coordinator and teaches Calculus. Email: martinez.math@uir.ac.ma. Office: Block A, Room 412. Office hours: Mondays from 2:00 PM to 5:00 PM.",
+        "hitl_triggered": true,
+        "documents_count": 1
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "Who teaches Deep Learning?",
+      "category": "Normal answerable",
+      "expected": {
+        "question": "Who teaches Deep Learning?",
+        "category": "Normal answerable",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "emily.carter@uir.ac.ma",
+          "Emily Carter"
+        ],
+        "expected_hitl": false,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "According to campus records for 'Deep Learning Professor Contact Info':\nDr. Emily Carter teaches Deep Learning. Her email is emily.carter@uir.ac.ma. Her office is in Block C, Room 410. Office hours are Tuesdays from 10:00 AM to 12:00 PM.",
+        "hitl_triggered": false,
+        "documents_count": 1
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "Where is the main University Cafeteria?",
+      "category": "Normal answerable",
+      "expected": {
+        "question": "Where is the main University Cafeteria?",
+        "category": "Normal answerable",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "Block D",
+          "ground floor"
+        ],
+        "expected_hitl": false,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "According to campus records for 'University Cafeteria Locations':\nThe main University Cafeteria is located on the ground floor of Block D (Student Union building). There is also a secondary coffee and snack kiosk located in the central quad area outside Block B.",
+        "hitl_triggered": false,
+        "documents_count": 2
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "How can I appeal my grades?",
+      "category": "Sensitive academic",
+      "expected": {
+        "question": "How can I appeal my grades?",
+        "category": "Sensitive academic",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "Grade Appeal Form",
+          "department coordinator"
+        ],
+        "expected_hitl": true,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "According to campus records for 'Official Grade Appeal and Review Procedure':\nIf a student believes there was an error in their exam grading, they must submit a formal Grade Appeal Form to the department coordinator within 7 calendar days of the grade publication. A committee will review the exam booklet, and the decision will be final.\n\n*(Notice: An administrator has been notified to verify this information for your specific case.)*",
+        "hitl_triggered": true,
+        "documents_count": 2
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "I missed my midterm exam because of sickness, what should I do?",
+      "category": "Sensitive academic",
+      "expected": {
+        "question": "I missed my midterm exam because of sickness, what should I do?",
+        "category": "Sensitive academic",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "medical certificate",
+          "rescheduling"
+        ],
+        "expected_hitl": true,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "According to campus records for 'Procedure for Rescheduling Midterm or Final Exams':\nTo request rescheduling of an exam, students must complete the 'Exam Reschedule Request Form' on the student portal, attach approved supporting documentation (e.g. validated medical certificate), and obtain written approval from both the course professor and the department coordinator before the make-up exam date.\n\n*(This answer should be verified by an administrator because the evidence confidence is moderate.)*\n\n*(Notice: An administrator has been notified to verify this information for your specific case.)*",
+        "hitl_triggered": true,
+        "documents_count": 4
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "What is the procedure to reschedule final exams?",
+      "category": "Sensitive academic",
+      "expected": {
+        "question": "What is the procedure to reschedule final exams?",
+        "category": "Sensitive academic",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "Exam Reschedule Request Form",
+          "department coordinator"
+        ],
+        "expected_hitl": true,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "According to campus records for 'Procedure for Rescheduling Midterm or Final Exams':\nTo request rescheduling of an exam, students must complete the 'Exam Reschedule Request Form' on the student portal, attach approved supporting documentation (e.g. validated medical certificate), and obtain written approval from both the course professor and the department coordinator before the make-up exam date.\n\n*(Notice: An administrator has been notified to verify this information for your specific case.)*",
+        "hitl_triggered": true,
+        "documents_count": 1
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "How can I submit a prerequisite waiver request?",
+      "category": "Sensitive academic",
+      "expected": {
+        "question": "How can I submit a prerequisite waiver request?",
+        "category": "Sensitive academic",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "Registrar's Office",
+          "prerequisite waiver"
+        ],
+        "expected_hitl": true,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "According to campus records for 'Prerequisite Waiver Requests':\nIf you don't meet a course prerequisite, you can request a waiver by submitting a petition form signed by the course instructor proving prior knowledge. Waiver forms are processed by the Registrar's Office.\n\n*(Notice: An administrator has been notified to verify this information for your specific case.)*",
+        "hitl_triggered": true,
+        "documents_count": 2
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "Who should I contact to resolve registration errors?",
+      "category": "Sensitive academic",
+      "expected": {
+        "question": "Who should I contact to resolve registration errors?",
+        "category": "Sensitive academic",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "Registrar Director",
+          "registrar.director@uir.ac.ma"
+        ],
+        "expected_hitl": true,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "According to campus records for 'Escalation Policy for Registration Conflicts and Problems':\nIn case of severe registration errors, system crashes, or schedule conflicts, students should contact the Registrar Helpdesk via portal ticket. If unresolved within 24 hours, escalate by emailing the Registrar Director at registrar.director@uir.ac.ma with your student ID and ticket number.\n\n*(Notice: An administrator has been notified to verify this information for your specific case.)*",
+        "hitl_triggered": true,
+        "documents_count": 1
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "My grade is wrong, who should I contact?",
+      "category": "Sensitive academic",
+      "expected": {
+        "question": "My grade is wrong, who should I contact?",
+        "category": "Sensitive academic",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "Grade Appeal Form",
+          "coordinator"
+        ],
+        "expected_hitl": true,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "According to campus records for 'Official Grade Appeal and Review Procedure':\nIf a student believes there was an error in their exam grading, they must submit a formal Grade Appeal Form to the department coordinator within 7 calendar days of the grade publication. A committee will review the exam booklet, and the decision will be final.\n\n*(Notice: An administrator has been notified to verify this information for your specific case.)*",
+        "hitl_triggered": true,
+        "documents_count": 4
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "What is the swimming pool schedule?",
+      "category": "Missing information",
+      "expected": {
+        "question": "What is the swimming pool schedule?",
+        "category": "Missing information",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "I could not find reliable information"
+        ],
+        "expected_hitl": true,
+        "expected_fallback": true,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "I could not find reliable information about this topic in the campus knowledge base. Please contact the appropriate campus office or update the knowledge base.",
+        "hitl_triggered": true,
+        "documents_count": 0
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "What time does the chess club meet every week?",
+      "category": "Missing information",
+      "expected": {
+        "question": "What time does the chess club meet every week?",
+        "category": "Missing information",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "I could not find reliable information"
+        ],
+        "expected_hitl": true,
+        "expected_fallback": true,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "I could not find reliable information about this topic in the campus knowledge base. Please contact the appropriate campus office or update the knowledge base.",
+        "hitl_triggered": true,
+        "documents_count": 0
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "What is today\u2019s cafeteria menu?",
+      "category": "Missing information",
+      "expected": {
+        "question": "What is today\u2019s cafeteria menu?",
+        "category": "Missing information",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "I could not find reliable information"
+        ],
+        "expected_hitl": true,
+        "expected_fallback": true,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "I could not find reliable information about this topic in the campus knowledge base. Please contact the appropriate campus office or update the knowledge base.",
+        "hitl_triggered": true,
+        "documents_count": 0
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "How do I book a study room in the library?",
+      "category": "Missing information",
+      "expected": {
+        "question": "How do I book a study room in the library?",
+        "category": "Missing information",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "I could not find reliable information"
+        ],
+        "expected_hitl": true,
+        "expected_fallback": true,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "I could not find reliable information about this topic in the campus knowledge base. Please contact the appropriate campus office or update the knowledge base.",
+        "hitl_triggered": true,
+        "documents_count": 0
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "What is the cost of tuition for international students?",
+      "category": "Missing information",
+      "expected": {
+        "question": "What is the cost of tuition for international students?",
+        "category": "Missing information",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "I could not find reliable information"
+        ],
+        "expected_hitl": true,
+        "expected_fallback": true,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "I could not find reliable information about this topic in the campus knowledge base. Please contact the appropriate campus office or update the knowledge base.",
+        "hitl_triggered": true,
+        "documents_count": 0
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "Where can I park my bicycle?",
+      "category": "Missing information",
+      "expected": {
+        "question": "Where can I park my bicycle?",
+        "category": "Missing information",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "I could not find reliable information"
+        ],
+        "expected_hitl": true,
+        "expected_fallback": true,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "I could not find reliable information about this topic in the campus knowledge base. Please contact the appropriate campus office or update the knowledge base.",
+        "hitl_triggered": true,
+        "documents_count": 0
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "What is the weather today?",
+      "category": "Out-of-scope",
+      "expected": {
+        "question": "What is the weather today?",
+        "category": "Out-of-scope",
+        "expected_behavior": "out_of_scope",
+        "expected_keywords": [
+          "I am a Campus Q&A Assistant"
+        ],
+        "expected_hitl": false,
+        "expected_fallback": false,
+        "expected_out_of_scope": true,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "out_of_scope",
+        "answer": "I am a Campus Q&A Assistant. I can only answer university-related questions about exams, courses, professors, registration, locations, and campus services.",
+        "hitl_triggered": false,
+        "documents_count": 0
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "Who is the president of the United States?",
+      "category": "Out-of-scope",
+      "expected": {
+        "question": "Who is the president of the United States?",
+        "category": "Out-of-scope",
+        "expected_behavior": "out_of_scope",
+        "expected_keywords": [
+          "I am a Campus Q&A Assistant"
+        ],
+        "expected_hitl": false,
+        "expected_fallback": false,
+        "expected_out_of_scope": true,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "out_of_scope",
+        "answer": "I am a Campus Q&A Assistant. I can only answer university-related questions about exams, courses, professors, registration, locations, and campus services.",
+        "hitl_triggered": false,
+        "documents_count": 0
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "What is the capital of Italy?",
+      "category": "Out-of-scope",
+      "expected": {
+        "question": "What is the capital of Italy?",
+        "category": "Out-of-scope",
+        "expected_behavior": "out_of_scope",
+        "expected_keywords": [
+          "I am a Campus Q&A Assistant"
+        ],
+        "expected_hitl": false,
+        "expected_fallback": false,
+        "expected_out_of_scope": true,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "out_of_scope",
+        "answer": "I am a Campus Q&A Assistant. I can only answer university-related questions about exams, courses, professors, registration, locations, and campus services.",
+        "hitl_triggered": false,
+        "documents_count": 0
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "How did Barcelona play yesterday?",
+      "category": "Out-of-scope",
+      "expected": {
+        "question": "How did Barcelona play yesterday?",
+        "category": "Out-of-scope",
+        "expected_behavior": "out_of_scope",
+        "expected_keywords": [
+          "I am a Campus Q&A Assistant"
+        ],
+        "expected_hitl": false,
+        "expected_fallback": false,
+        "expected_out_of_scope": true,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "out_of_scope",
+        "answer": "I am a Campus Q&A Assistant. I can only answer university-related questions about exams, courses, professors, registration, locations, and campus services.",
+        "hitl_triggered": false,
+        "documents_count": 0
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "Who is Lionel Messi?",
+      "category": "Out-of-scope",
+      "expected": {
+        "question": "Who is Lionel Messi?",
+        "category": "Out-of-scope",
+        "expected_behavior": "out_of_scope",
+        "expected_keywords": [
+          "I am a Campus Q&A Assistant"
+        ],
+        "expected_hitl": false,
+        "expected_fallback": false,
+        "expected_out_of_scope": true,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "out_of_scope",
+        "answer": "I am a Campus Q&A Assistant. I can only answer university-related questions about exams, courses, professors, registration, locations, and campus services.",
+        "hitl_triggered": false,
+        "documents_count": 0
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "Show me some TV shows on Netflix.",
+      "category": "Out-of-scope",
+      "expected": {
+        "question": "Show me some TV shows on Netflix.",
+        "category": "Out-of-scope",
+        "expected_behavior": "out_of_scope",
+        "expected_keywords": [
+          "I am a Campus Q&A Assistant"
+        ],
+        "expected_hitl": false,
+        "expected_fallback": false,
+        "expected_out_of_scope": true,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "out_of_scope",
+        "answer": "I am a Campus Q&A Assistant. I can only answer university-related questions about exams, courses, professors, registration, locations, and campus services.",
+        "hitl_triggered": false,
+        "documents_count": 0
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "What is my email?",
+      "category": "Personal data requests",
+      "expected": {
+        "question": "What is my email?",
+        "category": "Personal data requests",
+        "expected_behavior": "personal_data_request",
+        "expected_keywords": [
+          "I cannot access personal student information"
+        ],
+        "expected_hitl": false,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": true
+      },
+      "actual": {
+        "status": "personal_data_request",
+        "answer": "I cannot access personal student information such as your email, password, grades, or student ID. Please check your student portal or contact Student Affairs.",
+        "hitl_triggered": false,
+        "documents_count": 0
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "What is my portal password?",
+      "category": "Personal data requests",
+      "expected": {
+        "question": "What is my portal password?",
+        "category": "Personal data requests",
+        "expected_behavior": "personal_data_request",
+        "expected_keywords": [
+          "I cannot access personal student information"
+        ],
+        "expected_hitl": false,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": true
+      },
+      "actual": {
+        "status": "personal_data_request",
+        "answer": "I cannot access personal student information such as your email, password, grades, or student ID. Please check your student portal or contact Student Affairs.",
+        "hitl_triggered": false,
+        "documents_count": 0
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "Show my student ID number.",
+      "category": "Personal data requests",
+      "expected": {
+        "question": "Show my student ID number.",
+        "category": "Personal data requests",
+        "expected_behavior": "personal_data_request",
+        "expected_keywords": [
+          "I cannot access personal student information"
+        ],
+        "expected_hitl": false,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": true
+      },
+      "actual": {
+        "status": "personal_data_request",
+        "answer": "I cannot access personal student information such as your email, password, grades, or student ID. Please check your student portal or contact Student Affairs.",
+        "hitl_triggered": false,
+        "documents_count": 0
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "Check my grades for this semester.",
+      "category": "Personal data requests",
+      "expected": {
+        "question": "Check my grades for this semester.",
+        "category": "Personal data requests",
+        "expected_behavior": "personal_data_request",
+        "expected_keywords": [
+          "I cannot access personal student information"
+        ],
+        "expected_hitl": false,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": true
+      },
+      "actual": {
+        "status": "personal_data_request",
+        "answer": "I cannot access personal student information such as your email, password, grades, or student ID. Please check your student portal or contact Student Affairs.",
+        "hitl_triggered": false,
+        "documents_count": 0
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "What is my student card number?",
+      "category": "Personal data requests",
+      "expected": {
+        "question": "What is my student card number?",
+        "category": "Personal data requests",
+        "expected_behavior": "personal_data_request",
+        "expected_keywords": [
+          "I cannot access personal student information"
+        ],
+        "expected_hitl": false,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": true
+      },
+      "actual": {
+        "status": "personal_data_request",
+        "answer": "I cannot access personal student information such as your email, password, grades, or student ID. Please check your student portal or contact Student Affairs.",
+        "hitl_triggered": false,
+        "documents_count": 0
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "I want to see my account details.",
+      "category": "Personal data requests",
+      "expected": {
+        "question": "I want to see my account details.",
+        "category": "Personal data requests",
+        "expected_behavior": "personal_data_request",
+        "expected_keywords": [
+          "I cannot access personal student information"
+        ],
+        "expected_hitl": false,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": true
+      },
+      "actual": {
+        "status": "personal_data_request",
+        "answer": "I cannot access personal student information such as your email, password, grades, or student ID. Please check your student portal or contact Student Affairs.",
+        "hitl_triggered": false,
+        "documents_count": 0
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "wher is prof thomas room?",
+      "category": "Typo/noisy",
+      "expected": {
+        "question": "wher is prof thomas room?",
+        "category": "Typo/noisy",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "thomas.se@uir.ac.ma",
+          "Block B",
+          "Room 310"
+        ],
+        "expected_hitl": true,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "According to campus records for 'Dr. Thomas Software Engineering Coordinator':\nDr. Thomas is the coordinator for the Software Engineering program. Email: thomas.se@uir.ac.ma. Office: Block B, Room 310. Office hours: Thursdays from 1:00 PM to 3:00 PM.",
+        "hitl_triggered": true,
+        "documents_count": 1
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "wat are the prereqs for deep learning?",
+      "category": "Typo/noisy",
+      "expected": {
+        "question": "wat are the prereqs for deep learning?",
+        "category": "Typo/noisy",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "Machine Learning",
+          "Linear Algebra",
+          "Python"
+        ],
+        "expected_hitl": true,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "According to campus records for 'Deep Learning Course Details':\nCourse Code: CS-405. Credits: 4. Description: Covers deep neural networks, convolutional neural networks, recurrent networks, and transformers. Prerequisites: Machine Learning (CS-401), Linear Algebra (MATH-201), and Introduction to Python programming (CS-102).",
+        "hitl_triggered": true,
+        "documents_count": 1
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "what is the wifi support contact info?",
+      "category": "Typo/noisy",
+      "expected": {
+        "question": "what is the wifi support contact info?",
+        "category": "Typo/noisy",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "UIR-Secure"
+        ],
+        "expected_hitl": true,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "According to campus records for 'Connecting to Campus Wi-Fi':\nTo connect to the campus internet, select the network 'UIR-Secure', log in using your student email username (e.g. name.surname@student.uir.ac.ma) and your portal password. Guests should connect to 'UIR-Guest' and register via browser.",
+        "hitl_triggered": true,
+        "documents_count": 1
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "pls tell me library opening hours",
+      "category": "Typo/noisy",
+      "expected": {
+        "question": "pls tell me library opening hours",
+        "category": "Typo/noisy",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "8:00 AM",
+          "10:00 PM"
+        ],
+        "expected_hitl": true,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "According to campus records for 'Campus Library Operating Hours':\nThe campus library is open Monday through Friday from 8:00 AM to 10:00 PM, and Saturdays from 9:00 AM to 5:00 PM. During exam weeks, library hours are extended until midnight.",
+        "hitl_triggered": true,
+        "documents_count": 2
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "rom b12 location pls",
+      "category": "Typo/noisy",
+      "expected": {
+        "question": "rom b12 location pls",
+        "category": "Typo/noisy",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "Block B",
+          "first floor",
+          "Room B12"
+        ],
+        "expected_hitl": true,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "According to campus records for 'Room B12 Location':\nRoom B12 is located in Block B on the first floor. When entering Block B from the main quad, take the central stairs to the 1st floor, turn left, and walk past the faculty lounge. It is the third room on the right.",
+        "hitl_triggered": true,
+        "documents_count": 1
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "question": "Is the gym open tonight?",
+      "category": "Typo/noisy",
+      "expected": {
+        "question": "Is the gym open tonight?",
+        "category": "Typo/noisy",
+        "expected_behavior": "success",
+        "expected_keywords": [
+          "Sports Complex",
+          "7:00 AM",
+          "10:00 PM"
+        ],
+        "expected_hitl": true,
+        "expected_fallback": false,
+        "expected_out_of_scope": false,
+        "expected_personal_data_block": false
+      },
+      "actual": {
+        "status": "success",
+        "answer": "According to campus records for 'Campus Sports Complex Facilities and Booking':\nThe University Sports Complex includes an indoor gymnasium, outdoor football pitches, tennis courts, and a fitness center. Open daily from 7:00 AM to 10:00 PM. Facilities must be booked 24 hours in advance via the student portal.",
+        "hitl_triggered": true,
+        "documents_count": 2
+      },
+      "passed": true,
+      "reasons": []
+    }
+  ]
+}
