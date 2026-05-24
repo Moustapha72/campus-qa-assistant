@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model assets / weights (optional, but recommended to keep repo light)
+# If you want to keep them in git, you can remove these lines
+# models/intent_model.pt
+# models/vocab.pkl
+# models/label_encoder.pkl
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,181 @@
+question,label
+"When is the final exam for Computer Networks?",exam
+"What date is the mid-term for Artificial Intelligence?",exam
+"Where can I find the exam schedule for this semester?",exam
+"Is there an exam for the Python Programming course?",exam
+"How much is the final exam worth in the Database course?",exam
+"When do we get our final exam grades?",exam
+"What is the format of the Machine Learning exam?",exam
+"Are we allowed to use calculators in the Calculus exam?",exam
+"When is the make-up exam for Physics?",exam
+"Is the Chemistry final online or in-person?",exam
+"How long is the Data Structures exam?",exam
+"What topics will be covered in the Linear Algebra mid-term?",exam
+"Is the final exam cumulative for Statistics?",exam
+"Can I reschedule my exam if I have a conflict?",exam
+"When do midterms start?",exam
+"AI final exam schedule",exam
+"I missed my midterm exam because I was sick, what is the procedure to request a makeup?",exam
+"Will the Python midterm have multiple-choice questions or programming tasks?",exam
+"Is the organic chemistry exam going to be graded on a curve?",exam
+"Do we have to take the English exam in the computer lab or is it written on paper?",exam
+"What score do I need on the final exam to pass the class?",exam
+"Is the final exam next Monday or Tuesday?",exam
+"Can I bring a cheat sheet to the statistics midterm?",exam
+"How many hours do we have for the algorithms final?",exam
+"Calculus midterm date",exam
+"When will the grades for the database systems midterm be posted on the portal?",exam
+"Who is proctoring the physics exam in the main gym?",exam
+"Are there any practice exams available for the computer architecture class?",exam
+"I have two final exams scheduled at the same time, who should I contact to resolve this?",exam
+"Is the sociology exam open book?",exam
+"Who teaches Big Data?",professor
+"What is Professor Smith's email address?",professor
+"Where is Professor Davis's office?",professor
+"When are Professor Wilson's office hours?",professor
+"Who is the instructor for the advanced Algorithms class?",professor
+"How can I contact the professor for Soft Skills?",professor
+"Is Professor Johnson teaching Web Development this term?",professor
+"Who is the head of the Computer Science department?",professor
+"Can you give me the office hours of Dr. Martinez?",professor
+"Who teaches the afternoon session of Calculus 2?",professor
+"What is Dr. Taylor's phone number?",professor
+"Is Professor Brown available on Fridays?",professor
+"Who is teaching the Software Engineering course?",professor
+"How do I contact the coordinator for the Master's program?",professor
+"Who is Dr. Miller?",professor
+"Professor office hours",professor
+"I need to send an email to the deep learning professor, what is their contact info?",professor
+"Which professor is in charge of the robotics research lab?",professor
+"Is there a way to meet with the economics instructor outside of regular class times?",professor
+"Who teaches the database class on Tuesday mornings?",professor
+"Can you give me the office room number for Dr. Elizabeth?",professor
+"Who is the professor for the introduction to sociology course?",professor
+"I want to talk to Professor Garcia about my project, when is she free?",professor
+"How do I get in touch with Dr. Thomas?",professor
+"Who is the supervisor for the graduation thesis in data science?",professor
+"Can you tell me if Professor White is on campus today?",professor
+"Who is the lecturer for digital signal processing?",professor
+"What is the email of the physics department head?",professor
+"Is Dr. Clark teaching any courses next semester?",professor
+"Who is the course coordinator for Java programming?",professor
+"Where is room B12?",location
+"How do I get to the campus library?",location
+"Where is the student parking lot?",location
+"Where is the main administration building?",location
+"Can you show me where the university cafeteria is?",location
+"Where is the science lab located?",location
+"How do I find the gym on campus?",location
+"Where is the department of humanities?",location
+"Is there a study room available in the library?",location
+"Where can I find the printing center?",location
+"Where is the university health center?",location
+"Where are the student dorms?",location
+"How do I get to block C from block A?",location
+"Where is the career services office?",location
+"Direction to the library",location
+"Where is building 4?",location
+"I am lost and trying to find the auditorium, can you give me directions?",location
+"Where is the closest ATM on the university campus?",location
+"How do I get to the registrar's office from the main gate?",location
+"Where is the computer engineering laboratory located?",location
+"Is the bookstore near the student union building?",location
+"Where are the public restrooms in the science building?",location
+"Can you tell me how to get to the main sports field?",location
+"Where is the cafeteria located?",location
+"Which block is room 204 in?",location
+"Where is the student counseling center?",location
+"I need to go to the international student office, where is that?",location
+"Is there a prayer room on campus and where is it?",location
+"Where is the bus stop located relative to block D?",location
+"Where is the faculty lounge?",location
+"What are the prerequisites for Machine Learning?",course
+"Can you tell me more about the Introduction to Python course?",course
+"What is the course syllabus for Software Architecture?",course
+"How many credits is the Cybersecurity course?",course
+"Is Web Development offered in the spring semester?",course
+"What do we learn in the Data Science class?",course
+"Is the Operating Systems course hard?",course
+"What textbook is required for Calculus 1?",course
+"Are there any online courses available this term?",course
+"What is the syllabus of the Computer Graphics course?",course
+"Is there a lab session for the Physics course?",course
+"What elective courses can I take next semester?",course
+"Can you give me the course description for Mobile App Development?",course
+"Is the Cloud Computing course open to undergraduates?",course
+"Tell me about NLP course?",course
+"Syllabus for compiler design",course
+"What topics are taught in the introduction to data structures course?",course
+"Are there any prerequisites for taking advanced software testing?",course
+"What is the course code for natural language processing?",course
+"Does the cloud computing class require prior knowledge of networking?",course
+"How many credit hours do I get for completing the internship course?",course
+"Can you show me the syllabus for linear algebra?",course
+"Is the cybersecurity course a requirement or an elective for CS students?",course
+"What textbooks do I need to buy for the machine learning class?",course
+"Is there a project in the web engineering course?",course
+"Can you give me a list of all courses offered in the artificial intelligence track?",course
+"What is the difference between computer science 1 and computer science 2?",course
+"Is the embedded systems course highly technical?",course
+"Do I need to take calculus 2 before enrolling in statistics?",course
+"What electives are available for sophomore students?",course
+"How do I register for classes next semester?",registration
+"When does registration close for the fall term?",registration
+"Can I add a course after the deadline?",registration
+"How do I drop a class from my schedule?",registration
+"What is the deadline to change my major?",registration
+"Why am I getting a registration hold on my account?",registration
+"Can I enroll in two classes that overlap?",registration
+"How do I pay my registration fees?",registration
+"Who do I talk to if a class is full?",registration
+"Can I get a waiver for a course prerequisite?",registration
+"When does spring semester registration start?",registration
+"What is the maximum number of credits I can register for?",registration
+"How do I audit a course?",registration
+"Is there a waiting list for the Database Management class?",registration
+"Add/drop deadline",registration
+"How to drop a class",registration
+"I want to change my major from mechanical engineering to computer science, how do I do that?",registration
+"What is the deadline for enrolling in classes for this semester?",registration
+"Why does my portal say I have a financial hold preventing registration?",registration
+"How do I sign up for the waiting list of a closed class?",registration
+"Can I register for 21 credits this semester with special permission?",registration
+"When is the last day to drop a course without academic penalty?",registration
+"How do I register?",registration
+"Who is my academic advisor for course registration approval?",registration
+"Can I register for a course if I don't meet the prerequisite?",registration
+"How do I pay the tuition fees to complete my registration?",registration
+"I am having trouble registering online, is there a physical registration desk?",registration
+"Can a student audit a course without receiving a grade?",registration
+"When does the registration window open for senior students?",registration
+"How do I register for the summer term?",registration
+"What are the library opening hours?",general
+"How do I connect to the campus Wi-Fi?",general
+"When does the university close for the holidays?",general
+"How do I apply for a student ID card?",general
+"Where can I find the academic calendar?",general
+"What is the phone number of the reception desk?",general
+"Are visitors allowed in the student dormitories?",general
+"How do I reset my student portal password?",general
+"What events are happening on campus this week?",general
+"Is there a lost and found office?",general
+"How do I join the student council?",general
+"What are the scholarship opportunities available?",general
+"Where can I get public transport info for campus?",general
+"How do I access my university email?",general
+"Wi-Fi password",general
+"How to get student card",general
+"What are the hours of operation for the campus health center?",general
+"How do I log in to my university email account for the first time?",general
+"Where is the lost and found office if I lost my keys?",general
+"When is the campus closed for winter break?",general
+"How do I apply for a merit-based scholarship?",general
+"What is the contact number for the campus security office?",general
+"Can I get a refund on my parking permit?",general
+"What are the library hours today?",general
+"How do I reset my password?",general
+"Where can I find information about campus clubs and student activities?",general
+"Is the campus cafeteria open during weekends?",general
+"What are the rules for parking on campus?",general
+"How do I get my official academic transcript?",general
+"Are there any student discounts at the university bookstore?",general

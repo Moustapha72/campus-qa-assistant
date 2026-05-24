@@ -1,0 +1,219 @@
+[
+  {
+    "id": "exam_ai",
+    "intent": "exam",
+    "title": "Artificial Intelligence Exam Schedule",
+    "content": "The midterm exam for Artificial Intelligence is scheduled for November 14th from 10:00 AM to 12:00 PM in the Main Gymnasium. The final exam will take place on January 18th from 9:00 AM to 12:00 PM in Auditorium A.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "exam_big_data",
+    "intent": "exam",
+    "title": "Big Data Systems Exam Schedule",
+    "content": "The Big Data Systems final exam is scheduled for January 20th from 2:00 PM to 5:00 PM in Block C, Lab 102. It is an open-book exam, and students are permitted to bring one printed sheet of notes.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "exam_calculus",
+    "intent": "exam",
+    "title": "Calculus Exam Schedule",
+    "content": "Calculus 1 midterm is scheduled for November 12th at 8:00 AM in rooms B10 to B15. The final exam is cumulative and scheduled for January 15th from 9:00 AM to 11:30 AM in the Sports Hall.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "exam_data_structures",
+    "intent": "exam",
+    "title": "Data Structures Midterm Schedule",
+    "content": "The Data Structures midterm exam will be held on November 16th from 4:00 PM to 6:00 PM in the Computer Labs of Block D (Rooms D101 and D102). The exam consists of multiple-choice and programming sections.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "exam_general_policy",
+    "intent": "exam",
+    "title": "General Exam Policies and Guidelines",
+    "content": "All students must present a valid Student ID card to enter the exam room. Non-programmable scientific calculators are permitted unless stated otherwise by the proctor. Make-up exams require medical certificates submitted within 48 hours to the administration.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "prof_smith",
+    "intent": "professor",
+    "title": "Professor John Smith Contact Info",
+    "content": "Professor John Smith teaches Artificial Intelligence and Machine Learning. His email is john.smith@uir.ac.ma. His office is located in Block B, Room 204. Office hours are Tuesdays and Thursdays from 2:00 PM to 4:00 PM.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "prof_davis",
+    "intent": "professor",
+    "title": "Professor Sarah Davis Contact Info",
+    "content": "Professor Sarah Davis teaches Database Systems and Big Data. Her email is sarah.davis@uir.ac.ma. Her office is in Block C, Room 305. Office hours are Mondays and Wednesdays from 10:00 AM to 12:00 PM.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "prof_wilson",
+    "intent": "professor",
+    "title": "Professor James Wilson Contact Info",
+    "content": "Professor James Wilson teaches Computer Networks. His email is james.wilson@uir.ac.ma. His office is in Block B, Room 108. Office hours are Fridays from 9:00 AM to 11:30 AM.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "prof_martinez",
+    "intent": "professor",
+    "title": "Dr. Martinez Mathematics Coordinator Info",
+    "content": "Dr. Martinez is the Mathematics department coordinator and teaches Calculus. Email: martinez.math@uir.ac.ma. Office: Block A, Room 412. Office hours: Mondays from 2:00 PM to 5:00 PM.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "prof_thomas",
+    "intent": "professor",
+    "title": "Dr. Thomas Software Engineering Coordinator",
+    "content": "Dr. Thomas is the coordinator for the Software Engineering program. Email: thomas.se@uir.ac.ma. Office: Block B, Room 310. Office hours: Thursdays from 1:00 PM to 3:00 PM.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "loc_b12",
+    "intent": "location",
+    "title": "Room B12 Location",
+    "content": "Room B12 is located in Block B on the first floor. When entering Block B from the main quad, take the central stairs to the 1st floor, turn left, and walk past the faculty lounge. It is the third room on the right.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "loc_library",
+    "intent": "location",
+    "title": "Campus Main Library Location",
+    "content": "The Main Campus Library is a standalone building located adjacent to the student green parking lot. It spans three floors, with collaborative study areas on the 1st floor and silent study zones on the 2nd and 3rd floors.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "loc_auditorium",
+    "intent": "location",
+    "title": "Main Auditorium Location",
+    "content": "The Main Auditorium is located on the ground floor of Block A. It is directly opposite the reception desk inside the main entrance lobby.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "loc_health_center",
+    "intent": "location",
+    "title": "Student Health Center Location",
+    "content": "The Student Health Center is located on the ground floor of Block E (Residential Area). It is open Monday to Friday from 8:30 AM to 6:00 PM for medical consultations and emergency assistance.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "loc_cafeteria",
+    "intent": "location",
+    "title": "University Cafeteria Locations",
+    "content": "The main University Cafeteria is located on the ground floor of Block D (Student Union building). There is also a secondary coffee and snack kiosk located in the central quad area outside Block B.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "course_ml",
+    "intent": "course",
+    "title": "Machine Learning Course Details",
+    "content": "Course Code: CS-401. Credits: 4. Description: Introduces neural networks, support vector machines, and clustering algorithms. Prerequisites: Introduction to Python (CS-102) and Linear Algebra (MATH-201).",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "course_python",
+    "intent": "course",
+    "title": "Introduction to Python Programming",
+    "content": "Course Code: CS-102. Credits: 3. Description: An introductory programming course covering data structures, basic algorithms, syntax, and object-oriented programming. Prerequisites: None.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "course_db",
+    "intent": "course",
+    "title": "Database Management Systems Details",
+    "content": "Course Code: CS-305. Credits: 4. Description: Covers relational databases, SQL queries, database design, normalization, and transactions. Prerequisites: Data Structures and Algorithms (CS-201).",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "course_cybersecurity",
+    "intent": "course",
+    "title": "Cybersecurity Principles Details",
+    "content": "Course Code: CS-420. Credits: 3. Description: Covers network security, cryptography, risk management, and ethical hacking. Prerequisites: Computer Networks (CS-308).",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "course_algorithms",
+    "intent": "course",
+    "title": "Advanced Algorithms Course Requirements",
+    "content": "Course Code: CS-301. Credits: 4. Description: Advanced study of graph algorithms, dynamic programming, and complexity classes. Prerequisites: Data Structures (CS-201) and Discrete Mathematics (MATH-150).",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "reg_deadlines",
+    "intent": "registration",
+    "title": "Registration Timelines and Deadlines",
+    "content": "Course registration for the Fall semester opens on July 1st and closes on September 15th. Spring semester registration opens on December 1st and closes on January 25th. Late registrations incur a fee.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "reg_add_drop",
+    "intent": "registration",
+    "title": "Course Add/Drop Policies and Deadlines",
+    "content": "Students may add or drop classes via the portal during the first two weeks of the semester without penalty. The strict deadline is October 1st for Fall and February 10th for Spring.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "reg_financial_hold",
+    "intent": "registration",
+    "title": "Clearing Holds on Course Registration",
+    "content": "Registration holds are placed due to library fines, unpaid tuition fees, or missing transcripts. Students must resolve these holds at the Finance Office or Library Desk before they can enroll in any courses.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "reg_major_change",
+    "intent": "registration",
+    "title": "Process to Change Major Degree Programs",
+    "content": "To change your major, you must fill out the 'Major Transfer Request Form' on the student portal, obtain approval signatures from both department heads, and submit it before the midterm week of the semester.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "reg_prerequisite_waiver",
+    "intent": "registration",
+    "title": "Prerequisite Waiver Requests",
+    "content": "If you don't meet a course prerequisite, you can request a waiver by submitting a petition form signed by the course instructor proving prior knowledge. Waiver forms are processed by the Registrar's Office.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "gen_wifi",
+    "intent": "general",
+    "title": "Connecting to Campus Wi-Fi",
+    "content": "To connect to the campus internet, select the network 'UIR-Secure', log in using your student email username (e.g. name.surname@student.uir.ac.ma) and your portal password. Guests should connect to 'UIR-Guest' and register via browser.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "gen_id_card",
+    "intent": "general",
+    "title": "Applying for or Replacing Student ID Cards",
+    "content": "New student ID cards are issued by Student Affairs in Block A. If your card is lost or damaged, you must pay a replacement fee of 50 DH at the Finance Desk and present the receipt at Student Affairs to print a new one.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "gen_library_hours",
+    "intent": "general",
+    "title": "Campus Library Operating Hours",
+    "content": "The campus library is open Monday through Friday from 8:00 AM to 10:00 PM, and Saturdays from 9:00 AM to 5:00 PM. During exam weeks, library hours are extended until midnight.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "gen_scholarship",
+    "intent": "general",
+    "title": "Merit and Social Scholarship Applications",
+    "content": "Scholarship applications open annually in June. Students with a GPA of 3.8 or above qualify for academic merit discounts. Social scholarships require complete tax documentation and family income records.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "gen_security",
+    "intent": "general",
+    "title": "Campus Security and Lost & Found",
+    "content": "Campus security is active 24/7. Their hotline is +212 530 000 112. The official Lost & Found office is situated in Block A, Ground Floor next to Campus Security Desk. Unclaimed items are donated after 30 days.",
+    "source": "campus_knowledge_base"
+  },
+  {
+    "id": "course_dl",
+    "intent": "course",
+    "title": "Deep Learning Course Details",
+    "content": "Course Code: CS-405. Credits: 4. Description: Covers deep neural networks, convolutional neural networks, recurrent networks, and transformers. Prerequisites: Machine Learning (CS-401), Linear Algebra (MATH-201), and Introduction to Python programming (CS-102).",
+    "source": "campus_knowledge_base"
+  }
+]
